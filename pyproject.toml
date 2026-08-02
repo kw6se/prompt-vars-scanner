@@ -1,0 +1,9 @@
+[project]
+name = "prompt-vars-scanner"
+version = "0.1.0"
+description = "Scan prompt files for template variable mismatches."
+requires-python = ">=3.10"
+authors = [{ name = "Tobias Hofmann" }]
+
+[project.scripts]
+pvars = "pvars:main"
